@@ -7,11 +7,18 @@ Instagram conversation using its internal GraphQL API. Adapted from
 ## Installation and updates
 
 - Install the Tampermonkey browser extension.
+- Allow user scripts in your browser: open `chrome://extensions` in Chrome or
+  `edge://extensions` in Edge, click **Details** for Tampermonkey, and turn on
+  **Allow user scripts**. If that option is unavailable, enable **Developer mode**
+  on the extensions page instead. Firefox does not require this Chromium-specific step.
 - Open Tampermonkey and click **Create a new script**.
 - Copy the code from [instadmsweep.user.js](instadmsweep.user.js).
 - Replace all the default code in the editor with the copied code and save.
 - Open Instagram in your browser and open a conversation. Reload the page if it is already open.
 - Click the trash icon next to the conversation information button to open InstaDMSweep.
+
+See [Tampermonkey's permission instructions](https://www.tampermonkey.net/faq.php?locale=en&q=Q209)
+if your browser prevents scripts from running.
 
 To update, open the existing script in Tampermonkey, replace its code with the
 latest version, save, and reload Instagram.
